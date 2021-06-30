@@ -10,6 +10,6 @@ TXD = transmitted data, bytes (from device to host, as a "response")
 | CMD | RXD | TXD | Data Redundancy | Description |
 | --- | :---: | :---: | :---: | --- |
 | GET_STATUS | 0 | 1 | Y | return status byte |
-| CFG_PORTA | 0 | 1 | return status byte |
-| CFG_PORTB | 0 | 1 | return status byte |
+| CFG_PORTA | 0 | 1 | configure PORT A GPIO Direction |
+| CFG_PORTB | 0 | 1 |configure PORT A GPIO Direction|
 | CFGR_PORTA| 0 | 1 | return status byte |
