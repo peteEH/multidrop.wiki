@@ -8,5 +8,8 @@ RXD = received data, bytes (from host to device)
 TXD = transmitted data, bytes (from device to host, as a "response")
 
 | CMD | RXD | TXD | Description |
-| --- | --- | --- | --- |
-| STATUS | 0 | 1 | return status byte |
+| --- | :---: | :---: | --- |
+| GET_STATUS | 0 | 1 | return status byte |
+| CFG_PORTA | 0 | 1 | return status byte |
+| CFG_PORTB | 0 | 1 | return status byte |
+| CFGR_PORTA| 0 | 1 | return status byte |
