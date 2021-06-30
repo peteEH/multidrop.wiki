@@ -27,9 +27,14 @@ DRR = Data Return Redundancy - duplicate data bytes are returned from device
 |BUS_MESSAGES|0x14|0|4|Y|return how many full bus messages received in previous device-second | other valid bus messages observed on bus|
 |UART_STATS|0x15|0|4|Y|return how many UART bytes were received in the previous device-second||
 |BUS_TIMEOUTS|0x16|0|4|Y|return how many bus timeouts this device has experienced | a result of loss of sync or loss of a byte|
-
-
-|RSVD4|0xF0|0|0|N|reserved command word||
+|DEBUG_LED_TOGGLE|0x1A|0|0|N|toggle state of single GPIO (usually LED connected)||
+|DEBUG_LED_BLINK|0x1B|0|0|N|blink single GPIO (usually LED connected)|up to 1~2 seconds|
+|UPTIME_UPPER_MSEC|0x21|0|2|N|return uptime, LSB=512ms||
+|UPTIME_MSEC|0x22|0|2|N|return uptime, LSB=1ms||
+|GET_UUID|0x23|0|12|Y|return unique 48-bit device ID||
+|GET_UUID_DELAYED|0x40|2|12|Y|receive new address and UUID Retry Counts, return unique 48-bit device ID after a delay|delay = 1ms*UUID|
+|SET_ADDRESS_BY_UUID|0x41|10|4|Y|set a new device address through a 40-bit unique ID|UUID lower 40 bits used here|
+|SET_ADDRESS|0x42|2|1|N|set a new device address for this address and return the new address||
 |RSVD5|0xF1|0|0|N|reserved command word||
 |RSVD6|0xF2|0|0|N|reserved command word||
 |RSVD7|0xF3|0|0|N|reserved command word||
