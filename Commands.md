@@ -6,8 +6,9 @@ CMD is sent twice, some data bytes are also sent more than once:
 
 RXD = received data, bytes (from host to device)
 TXD = transmitted data, bytes (from device to host, as a "response")
+DRR = Data Return Redundancy - duplicate data bytes are returned from device
 
-| CMD | RXD | TXD | Data Redundancy | Description |
+|CMD|RXD|TXD|DRR|Description|
 | --- | :---: | :---: | :---: | --- |
 |GET_STATUS|0|1|Y|return status byte|
 |CFG_PORTA|1|1|Y|configure PORT A GPIO Direction|
