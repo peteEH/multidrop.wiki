@@ -2,7 +2,12 @@
 
 CMD is sent twice, some data bytes are also sent more than once:
 [ADDR] [CMD] [CMD] [RXD0*] [RXD1*] ...
-  *data optional, depends on command
+* data optional, depends on command
+* ADDR = A3|A2|A1|A0|A3|A2|A1|A0
+> A3|A2|A1|A0 = 4 bit device address
+> 0000, 1110, 1111 are invalid/reserved single unit device addresses
+
+***
 
 * RXD = received data, bytes (from host to device)
 * TXD = transmitted data, bytes (from device to host, as a "response")
