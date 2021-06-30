@@ -4,9 +4,9 @@ CMD is sent twice, some data bytes are also sent more than once:
 [ADDR] [CMD] [CMD] [RXD0*] [RXD1*] ...
   *data optional, depends on command
 
-RXD = received data, bytes (from host to device)
-TXD = transmitted data, bytes (from device to host, as a "response")
-DRR = Data Return Redundancy - duplicate data bytes are returned from device
+* RXD = received data, bytes (from host to device)
+* TXD = transmitted data, bytes (from device to host, as a "response")
+* DRR = Data Return Redundancy - duplicate data bytes are returned from device
 
 |CMD|0xCMD|RXD|TXD|DRR|Description|Detail|
 | --- | :---: | :---: | :---: | :---: | --- | --- |
