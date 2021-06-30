@@ -7,9 +7,9 @@ CMD is sent twice, some data bytes are also sent more than once:
 RXD = received data, bytes (from host to device)
 TXD = transmitted data, bytes (from device to host, as a "response")
 
-| CMD | RXD | TXD | Description |
-| --- | :---: | :---: | --- |
-| GET_STATUS | 0 | 1 | return status byte |
+| CMD | RXD | TXD | Data Redundancy | Description |
+| --- | :---: | :---: | :---: | --- |
+| GET_STATUS | 0 | 1 | Y | return status byte |
 | CFG_PORTA | 0 | 1 | return status byte |
 | CFG_PORTB | 0 | 1 | return status byte |
 | CFGR_PORTA| 0 | 1 | return status byte |
