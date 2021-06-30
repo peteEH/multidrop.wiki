@@ -5,8 +5,9 @@ CMD is sent twice, some data bytes are also sent more than once:
 * data optional, depends on command
 * ADDR = A3|A2|A1|A0|A3|A2|A1|A0
 > A3|A2|A1|A0 = 4 bit device address
-> 0000, 1110, 1111 are invalid/reserved single unit device addresses
-
+> > 0000, 1110, 1111 are invalid/reserved single unit device addresses
+> > 0000 - DISCOVERY Address
+> > 1111 - 
 ***
 
 * RXD = received data, bytes (from host to device)
