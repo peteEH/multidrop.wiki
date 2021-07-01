@@ -1,7 +1,8 @@
+## Packet Format
 **[ADDRESS][COMMAND][DATA]**  
 [1 Byte][2 Bytes][0 ~ 12 Bytes]
 
-**[ADDRESS]**
+## Address 
 * 4 bit unique device address  
 * 4 bits repeated twice in transmitted address byte  
 * 0x11, 0x22, 0x33, 0x44, etc  
@@ -18,7 +19,7 @@
 > `0xFF` = reserved extension
 >> reserved for future use
 
-**[COMMAND]**
+## Commands
 * command byte is 8 bits, repeated twice on the bus for error checking
 * certain command ranges indicate different data payload sizes
 * `0x00`, `0xF0` through `0xFF`= reserved commands
@@ -37,7 +38,9 @@
 * no data bytes expected
 
 
-**[DATA]**  
+## Data Payload
+* Data is duplicated for redundancy
+* Data can be 0, 2, 8, 16 bytes on the bus (0, 1, 4, 8 useful bytes of data)
 
 
 
