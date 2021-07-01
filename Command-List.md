@@ -18,10 +18,10 @@ CMD is sent twice, some data bytes are also sent more than once:
 | --- | :---: | :---: | :---: | :---: | --- | --- |
 |RSVD0|0x00|0|0|N|reserved command word||
 |GET_STATUS|0x01|0|2|Y|return status byte|
-|CFG_PORTA|0x02|2|2|Y|configure PORT A GPIO Direction|0=IN, 1=OUT|
-|CFG_PORTB|0x03|2|2|Y|configure PORT B GPIO Direction|0=IN, 1=OUT|
-|CFGR_PORTA|0x04|2|2|Y|configure resistor pull-up/down on PORT A|0=PD, 1=PU|
-|CFGR_PORTB|0x05|2|2|Y|configure resistor pull-up/down on PORT B|0=PD, 1=PU|
+|CFG_PORTA|0x02|2|2|Y|PORT A GPIO Direction|0=IN, 1=OUT|
+|CFG_PORTB|0x03|2|2|Y|PORT B GPIO Direction|0=IN, 1=OUT|
+|CFGR_PORTA|0x04|2|2|Y|resistor pull-up/down on PORT A|0=PD, 1=PU|
+|CFGR_PORTB|0x05|2|2|Y|resistor pull-up/down on PORT B|0=PD, 1=PU|
 |GET_PORTA|0x06|0|2|Y|readback PORT A GPIO||
 |GET_PORTB|0x07|0|2|Y|readback PORT B GPIO||
 |SET_PORTA|0x08|2|2|Y|set PORT A GPIO, return port byte||
@@ -41,6 +41,9 @@ CMD is sent twice, some data bytes are also sent more than once:
 |GET_UUID_DELAYED|0x40|2|12|Y|receive new address and UUID Retry Counts, return unique 48-bit device ID after a delay|delay = 1ms*UUID|
 |SET_ADDRESS_BY_UUID|0x41|10|4|Y|set a new device address through a 40-bit unique ID|UUID lower 40 bits used here|
 |SET_ADDRESS|0x42|2|1|N|set a new device address for this address and return the new address||
+
+|CFG_TMP102|0x90|2|1|N|configure device to read from TMP102 I2C device||
+|READ_TMP102|0x91|0|2|Y|return temperature register value||
 
 |RSVD4|0xF0|0|0|N|reserved command word||
 |RSVD5|0xF1|0|0|N|reserved command word||
