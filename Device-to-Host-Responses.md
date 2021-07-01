@@ -2,12 +2,13 @@
 * Host to device responses are duplicated for redundancy.
 * Majority of responses are 2 Byte or 4 Bytes.
 * UUID specific responses are 12 bytes (48-bit UUID).
-* A standard confirm or "ACK" response is `0xA2`
-* A standard error or "nACK" response is `0x52`
+* A standard confirm or "ACK" response is `0xA5` (**not** duplicated)
+* A standard error or "nACK" response is `0x5A` (**not** duplicated)
 
 ## Device to Host UART busy
 * Bus interference is not checked, i.e. in situations of address contention.
 * Host is responsible for discovery and enumeration of devices to ensure unique addresses have been assigned
+* A typical response takes 2-byte: <225us, 4-byte: <450us   (after full message reception)
 
 ## Device responses which could take longer than the shortest host command
 * the only message which could potentially conflict with timing on the bus are UUID queries  
