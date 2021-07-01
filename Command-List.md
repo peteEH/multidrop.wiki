@@ -41,10 +41,8 @@ CMD is sent twice, some data bytes are also sent more than once:
 |GET_UUID_DELAYED|0x40|2|12|Y|receive new address and UUID Retry Counts, return unique 48-bit device ID after a delay|delay = 1ms*UUID|
 |SET_ADDRESS_BY_UUID|0x41|10|4|Y|set a new device address through a 40-bit unique ID|UUID lower 40 bits used here|
 |SET_ADDRESS|0x42|2|1|N|set a new device address for this address and return the new address||
-
 |CFG_TMP102|0x90|2|1|N|configure device to read from TMP102 I2C device||
 |READ_TMP102|0x91|0|2|Y|return temperature register value||
-
 |RSVD4|0xF0|0|0|N|reserved command word||
 |RSVD5|0xF1|0|0|N|reserved command word||
 |RSVD6|0xF2|0|0|N|reserved command word||
