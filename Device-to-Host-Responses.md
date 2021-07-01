@@ -13,7 +13,7 @@
 ## Device responses which could take longer than the shortest host command
 * the only message which could potentially conflict with timing on the bus are UUID queries  
 * all other messages, the response should occur before another device command has been processed and response occurs
-* device UUID commands can take up to 1ms (responses)
+* device UUID commands can take up to 1.25ms to complete (response from device) - this is up to 12 bytes
 
 ## Device Discovery and Auto Addressing
 * if the host performs a UUID or device discovery, the expectation is that it will not issue new commands until the completion of those commands
