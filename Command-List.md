@@ -41,6 +41,7 @@ CMD is sent twice, some data bytes are also sent more than once:
 |GET_UUID_DELAYED|0x40|2|12|Y|receive new address and UUID Retry Counts, return unique 48-bit device ID after a delay|delay = 1ms*UUID|
 |SET_ADDRESS_BY_UUID|0x41|10|4|Y|set a new device address through a 40-bit unique ID|UUID lower 40 bits used here|
 |SET_ADDRESS|0x42|2|1|N|set a new device address for this address and return the new address||
+|RSVD4|0xF0|0|0|N|reserved command word||
 |RSVD5|0xF1|0|0|N|reserved command word||
 |RSVD6|0xF2|0|0|N|reserved command word||
 |RSVD7|0xF3|0|0|N|reserved command word||
@@ -51,5 +52,5 @@ CMD is sent twice, some data bytes are also sent more than once:
 |RSVD12|0xF8|0|0|N|reserved command word||
 |RSVD13|0xF9|0|0|N|reserved command word||
 |RSVD14|0xFA|0|0|N|reserved command word||
-|EXT_CMD|0xFE|2|2|Y|reserved command extension word||
-
+|EXT_CMD0|0xFD|2|2|Y|reserved command extension word||
+|EXT_CMD1|0xFE|2|2|Y|reserved command extension word||
