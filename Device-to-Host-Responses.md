@@ -2,8 +2,8 @@
 * Host to device responses are duplicated for redundancy.
 * Majority of responses are 2 Byte or 4 Bytes.
 * UUID specific responses are 12 bytes (48-bit UUID).
-* A standard confirm or "ACK" response is `0xA5` (**not** duplicated)
-* A standard error or "nACK" response is `0x5A` (**not** duplicated)
+* A standard confirm or "ACK" response is `0xA5` (**not** duplicated) - for commands with no response
+* A standard error or "nACK" response is `0x5A` (**not** duplicated) - for commands with no response
 
 ## Device to Host UART busy
 * Bus interference is not checked, i.e. in situations of address contention.
