@@ -10,9 +10,11 @@ option to have a simple network of low complexity devices, with an easier protoc
 
 [ADDR] = `0x00` through `0xFF` 
 * `0x00` - reserved  
+* `0x01` ~ `0xCC`- up to 12 unique addresses/devices on bus
 * `0xDD` - reserved  
 * `0xEE` - reserved  
 * `0xFF` - reserved  
+
 
 [CMD]  = `0x00` through `0xFF` - (repeated for redundancy/error checking)  
 [DATA0] == [DATA0]  - repeated for simple error checking  
@@ -50,6 +52,24 @@ device responses are always 4 bytes long
 |CFG_WDT|0x90|setup watchdog|return confirmation|
 |RST_WDT|0x93|stop watchdog|disable watchdog|
 |CLR_WDT|0x95|setup watchdog|clear watchdog count/timer|
+|DEV_RST|0x97|self reset|password byte = A5 - resets device to defaults|
 |CUSTOM#|0xC0~0xCF|macro #|run custom macro #|
 |RSVD1|0xEE|reserved command word||
 |RSVD2|0xFF|reserved command word||
+
+end of table...  
+
+## Device Setup
+Application Use (general purpose)
+4 - Analog inputs
+8 - GPIO  
+
+Device Configuration
+2 - Device Address (analog) - 16 options
+1 - Baud Rate (digital)
+* 0 = 9600
+* 1 = 19200
+* FLOAT = 115200
+
+1 - Config0  
+1 - Config1
