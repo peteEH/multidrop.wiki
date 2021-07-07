@@ -1,1 +1,1 @@
-Welcome to the multidrop wiki!
+multidrop wiki
