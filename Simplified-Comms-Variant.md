@@ -31,20 +31,21 @@ device responses are always 4 bytes long
 |SET_GPIO|0x02|set gpio|8 bits of GPIO capability|
 |CFG_GPIO|0x03|config gpio| direction control - 1=out 0=in|
 |REN_GPIO|0x04|gpio pullup/down| pullup/down control - 1=pu 0=pd|
-|GET_ANALOG0|0x10|get a0|return analog input value|
-|GET_ANALOG1|0x11|get a1|return analog input value|
-|GET_ANALOG2|0x12|get a2|return analog input value|
-|GET_ANALOG3|0x13|get a3|return analog input value|
-|STATUS|0x20|get status|return status register|
+|GET_ANALOG0|0x12|get a0|return analog input value|
+|GET_ANALOG1|0x13|get a1|return analog input value|
+|GET_ANALOG2|0x14|get a2|return analog input value|
+|GET_ANALOG3|0x15|get a3|return analog input value|
+|GET_STATUS|0x20|get status|return status register|
+|RSV|0x23~0x2D|reserved|reserved|
 |VALUE_TRIGGER0|0x40|trigger value|setup trigger for analog 0|
 |CFG_TRIGGER0|0x41|trigger config|setup trigger action for analog 0|
 |VALUE_TRIGGER1|0x42|trigger value|setup trigger for analog 1|
 |CFG_TRIGGER1|0x43|trigger config|setup trigger action for analog 1|
-|VALUE_TRIGGER2|0x44|trigger value|setup trigger for analog 2|
-|CFG_TRIGGER2|0x45|trigger config|setup trigger action for analog 2|
-|VALUE_TRIGGER3|0x46|trigger value|setup trigger for analog 3|
-|CFG_TRIGGER3|0x47|trigger config|setup trigger action for analog 3|
-|TRIG_STATUS|0x49|trigger status|over/under threshold summary register|
+|VALUE_TRIGGER2|0x48|trigger value|setup trigger for analog 2|
+|CFG_TRIGGER2|0x49|trigger config|setup trigger action for analog 2|
+|VALUE_TRIGGER3|0x4A|trigger value|setup trigger for analog 3|
+|CFG_TRIGGER3|0x4B|trigger config|setup trigger action for analog 3|
+|TRIG_STATUS|0x4F|trigger status|over/under threshold summary register|
 |UUID0|0x50|reserved|reserved|
 |UUID1|0x51|reserved|reserved|
 |CFG_WDT|0x90|setup watchdog|return confirmation|
