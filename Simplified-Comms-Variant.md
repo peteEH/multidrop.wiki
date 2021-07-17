@@ -10,15 +10,13 @@ option to have a simple network of low complexity devices, with an easier protoc
 
 [ADDR] = `0x00` through `0xFF` 
 * `0x00` - reserved  
-* `0x01` ~ `0xCC`- up to 12 unique addresses/devices on bus
+* `0x11` ~ `0xCC`- up to 12 unique addresses/devices on bus
 * `0xDD` - reserved  
 * `0xEE` - reserved  
 * `0xFF` - reserved  
 
-
 [CMD]  = `0x00` through `0xFF` - (repeated for redundancy/error checking)  
 [DATA0] == [DATA0]  - repeated for simple error checking  
-
 
 ### Device to Host
 [DATA0] [DATA0] [DATA1] [DATA1]  
