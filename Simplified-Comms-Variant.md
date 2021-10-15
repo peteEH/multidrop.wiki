@@ -23,7 +23,7 @@ option to have a simple network of low complexity devices, with an easier protoc
 [DATA0] [DATA0] [DATA1] [DATA1]  
 [DATA0] == [DATA0]  - repeated for simple error checking  
 [DATA1] == [DATA1]  - repeated for simple error checking  
-**device responses are always 4 bytes long  **
+**device responses are always 4 bytes long**
 
 |CMD|0xCMD|Description|Detail|
 | --- | :---: | --- | --- |
@@ -31,7 +31,8 @@ option to have a simple network of low complexity devices, with an easier protoc
 |GET_GPIO|0x01|get gpio|8 bits of GPIO capability|
 |SET_GPIO|0x02|set gpio|8 bits of GPIO capability|
 |CFG_GPIO|0x03|config gpio| direction control - 1=out 0=in|
-|REN_GPIO|0x04|gpio pullup/down| pullup/down control - 1=pu 0=pd|
+|REN_GPIO|0x04|gpio pull enable|1=en 0=dis|
+|RCFG_GPIO|0x04|gpio pullup/down| pullup/down control - 1=pu 0=pd|
 |GET_ANALOG0|0x12|get a0|return analog input value|
 |GET_ANALOG1|0x13|get a1|return analog input value|
 |GET_ANALOG2|0x14|get a2|return analog input value|
@@ -62,14 +63,18 @@ end of table...
 ## Device Setup
 Application Use (general purpose)
 4 - Analog inputs
-8 - GPIO  
+the end-use application can configure and use up to 4 analog inputs
 
-Device Configuration
+8 - GPIO  
+the end-use application can configure and use up to 8 digital inputs/outputs
+
+
+Device Configuration Pins
 2 - Device Address (analog) - 16 options
 1 - Baud Rate (digital)
 * 0 = 9600
 * 1 = 19200
 * FLOAT = 115200
 
-1 - Config0  
-1 - Config1
+1 - Config0 (digital)
+1 - Config1 (digital)
