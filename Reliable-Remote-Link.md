@@ -2,7 +2,7 @@
 * develop a fail-safe transparent GPIO link between two boards
 * fail-safe does not necessarily mean reliable
 * if either side fails, the I/Os shall be tri-stated (Hi-Z)
-* transfer up to 8 GPIOs (4 in / 4 out) between two controllers
+* transfer up to 8 GPIOs (4 in / 4 out) between two MCUs
 * optionally change the the ratio of GPIOs (i.e. one-way links - 8 inputs on the controller, 8 outputs on the peripheral device)
 * controller / peripheral mode - the bus has only two devices on it
 
