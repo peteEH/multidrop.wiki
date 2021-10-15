@@ -46,7 +46,7 @@ total of 6 bytes per exchange, full-duplex
 * 3/5 control message vote on peripheral
 * minimum frequency content in signal: 46kHz
 * 4ms WDT on peripheral, reset with a control message vote success
-* peripheral updates outputs every ~14 bytes (i.e. 140/230400 = 610us)
+* peripheral updates outputs every ~14 bytes + overhead (i.e. 140/230400 + 20us = 630us)
 
 Example transaction:
 0001 1110 - 1100 1100 - [CTRL] - 1100 1100 - 0011 0011  
