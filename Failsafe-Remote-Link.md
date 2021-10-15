@@ -49,9 +49,14 @@ total of 6 bytes per exchange, full-duplex
 * peripheral updates outputs every ~14 bytes + overhead (i.e. 140/230400 + 20us = 630us)
 
 Example transaction:
-0001 1110 - 1100 1100 - [CTRL] - 1100 1100 - 0011 0011  
+0011 0011 - 1100 1100 - [CTRL] - 1110 0111 - 0011 0110  
 [CTRL]  (examples below)  
 0000 0000 => 0101 0101 0101 0101  
 1010 0101 => 1001 1001 0110 0110  
 1111 1111 => 1010 1010 1010 1010  
 ... repeated 5 times on the bus
+
+* a vote that is marginal (3,4/5) will be indicated by a warning LED/GPIO
+* a vote that fails (0,1,2/5) will be indicated by an error LED/GPIO
+* a sync header or status that is abnormal will be indicated by a status LED/GPIO
+
