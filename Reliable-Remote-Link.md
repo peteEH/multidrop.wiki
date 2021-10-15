@@ -12,11 +12,11 @@
 * communications threshold exceeded - minimum time between received packets
 
 ### Packet Structure - Controller to Peripheral
-[Unique Header]  [Control Message]  [Config/Key]
+[Unique Header]  [Control Message]  [Config/Key]  
 [2] [3] [1]
 
 ### Packet Structure - Peripheral Return Message
-[Unique Header]  [Control Message]  [Config/Key]
+[Unique Header]  [Control Message]  [Config/Key]  
 [2] [3] [1]
 
 total of 6 bytes per exchange, full-duplex
@@ -39,7 +39,7 @@ total of 6 bytes per exchange, full-duplex
 
 # Optional mode - higher latency, more robust - one-way
 ### Packet Structure - Controller to Peripheral
-[Sync]  [Control Message]  [Status] = (time gap) = [...]
+[Sync]  [Control Message]  [Status] = (time gap) = [...]  
 [2] [10] [2]
 
 * controller Manchester encodes inputs (16 bits per 8-bit port)
