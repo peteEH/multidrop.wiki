@@ -14,6 +14,7 @@ option to have a simple network of low complexity devices, with an easier protoc
 * `0xDD` - reserved  
 * `0xEE` - reserved  
 * `0xFF` - reserved  
+   actual device address is only a nibble wide - each nibble must match (as a simple error check scheme)
 
 [CMD]  = `0x00` through `0xFF` - (repeated for redundancy/error checking)  
 [DATA0] == [DATA0]  - repeated for simple error checking  
@@ -22,7 +23,7 @@ option to have a simple network of low complexity devices, with an easier protoc
 [DATA0] [DATA0] [DATA1] [DATA1]  
 [DATA0] == [DATA0]  - repeated for simple error checking  
 [DATA1] == [DATA1]  - repeated for simple error checking  
-device responses are always 4 bytes long  
+**device responses are always 4 bytes long  **
 
 |CMD|0xCMD|Description|Detail|
 | --- | :---: | --- | --- |
