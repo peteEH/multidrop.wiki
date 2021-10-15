@@ -49,9 +49,9 @@ total of 6 bytes per exchange, full-duplex
 * peripheral updates outputs every ~14 bytes (i.e. 140/230400 = 610us)
 
 Example transaction:
-0001 1110 - 1100 1100 - [CTRL] - 1100 1100 - 0011 0011
-[CTRL]  (examples below)
-0000 0000 => 0101 0101 0101 0101
-1010 0101 => 1001 1001 0110 0110
-1111 1111 => 1010 1010 1010 1010
+0001 1110 - 1100 1100 - [CTRL] - 1100 1100 - 0011 0011  
+[CTRL]  (examples below)  
+0000 0000 => 0101 0101 0101 0101  
+1010 0101 => 1001 1001 0110 0110  
+1111 1111 => 1010 1010 1010 1010  
 ... repeated 5 times on the bus
