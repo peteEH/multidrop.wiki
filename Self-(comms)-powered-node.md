@@ -26,14 +26,14 @@ return packet:
 [6 | DATA] - 3 bytes of duplicated data
 
 
-[WAKE]
+[WAKE]  
 0x0D  
 
-[ADDR]
+[ADDR]  
 0x10 through 0xF0  
 0x00 - not allowed  
 0x01 ~ 0x0F - rsvd  
 0xF1 ~ 0xFF - rsvd
 
-[CMD]
+[CMD]  
 0x11 through 0xEF  
