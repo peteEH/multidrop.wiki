@@ -17,13 +17,13 @@ device consumes <1uA in low power mode
 * bus power proportional to transaction rates
 
 packet in low power mode:  
-[1|WAKE]  [2|ADDR]  [2|CMD]  [2|DATA] - transmission gap is >= 100us
+[1 | WAKE]  [2 | ADDR]  [2 | CMD]  [2 | DATA] - transmission gap is >= 100us
 
 packet in normal mode:  
-[2|ADDR]  [2|CMD]  [2|DATA]
+[2 | ADDR]  [2 | CMD]  [2 | DATA]
 
 return packet:  
-[6|DATA]
+[6 | DATA]
 
 [ADDR]
 0x10 through 0xF0  
