@@ -16,13 +16,13 @@ device consumes <1uA in low power mode
 * 19,200/(7*10) = 274 transactions/second
 * bus power proportional to transaction rates
 
-packet in low power mode:
+packet in low power mode:  
 [1|WAKE][2|ADDR][2|CMD][2|DATA] - transmission gap is >= 100us
 
-packet in normal mode:
+packet in normal mode:  
 [2|ADDR][2|CMD][2|DATA]
 
-return packet:
+return packet:  
 [6|DATA]
 
 [ADDR]
